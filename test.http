@@ -1,0 +1,13 @@
+POST http://localhost:8080/metrics
+Content-Type: application/json
+
+//GET http://localhost:8080/metrics
+
+{
+  "serviceName": "payment-service",
+  "cpuUsage": 72,
+  "memoryUsage": 65,
+  "latency": 180,
+  "errorRate": 0.03,
+  "timestamp": 1710000000
+}
